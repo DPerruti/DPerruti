@@ -18,15 +18,6 @@
   <img src="https://skillicons.dev/icons?i=js,react,vue,html,css,python,git&theme=dark" alt="JavaScript, React, Vue, HTML, CSS, Python, Git" />
 </p>
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/DPerruti">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DPerruti&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DPerruti&layout=compact&langs_count=7&theme=dark&hide_border=true" alt="Most used languages" />
-  </a>
-</div>
-
 ### 🐍 Contributions
 
 <div align="center">
