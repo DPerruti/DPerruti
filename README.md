@@ -6,20 +6,12 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DPerruti&color=58a6ff&style=flat-square&label=Profile+views" alt="Profile views" />
-</p>
-
 ---
 
 ### 📊 GitHub Stats
 
 <div align="center">
   <img height="180em" src="https://streak-stats.demolab.com?user=DPerruti&theme=dark&hide_border=true" alt="GitHub streak stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DPerruti&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
 </div>
 
 ### 🐍 Contributions
